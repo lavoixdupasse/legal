@@ -320,9 +320,16 @@
   Le logiciel Subterra Desktop, qui permet d'ouvrir et de modifier une session
   <code>.subterra</code> sur un ordinateur Windows, suit les mêmes principes :
   aucun compte, aucun serveur de l'éditeur, aucune donnée transmise à l'éditeur.
-  Il contacte l'IGN et OpenStreetMap pour le plan de situation du rapport et la
-  vue éclatée, dans les mêmes conditions que l'Application, et garde ces données
-  en cache sur l'ordinateur. Votre travail en cours est conservé localement afin
+  Il contacte l'IGN et OpenStreetMap pour le plan de situation du rapport, le
+  choix d'un point sur la carte et la vue éclatée, dans les mêmes conditions que
+  l'Application, et garde ces données en cache sur l'ordinateur. Le rapport étant
+  affiché dès l'ouverture d'une session, le fond de carte de son plan de situation
+  est demandé à ce moment-là si la session a une position GPS. La recherche de
+  lieu OpenStreetMap Nominatim n'est contactée que si vous tapez un nom de lieu
+  dans le choix d'un point sur la carte : seul le texte tapé est envoyé. Le calcul de
+  l'épaisseur de terrain (dans le rapport) ne contacte l'IGN que lorsque vous le lancez : il
+  demande le relief d'un rectangle entourant votre réseau, arrondi à 500 m (jamais
+  le tracé lui-même), puis le garde sur l'ordinateur. Votre travail en cours est conservé localement afin
   de pouvoir être repris après un arrêt inattendu du logiciel.
 </p>
 <h2>Rapports de plantage</h2>
