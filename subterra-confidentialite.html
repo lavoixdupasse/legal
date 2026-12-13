@@ -278,7 +278,7 @@
   suivants, uniquement quand vous utilisez la fonction concernée :
 </p>
 <ul>
-  <li><strong>IGN, Géoplateforme</strong> (<code>data.geopf.fr</code>) — fonds de carte (photographie aérienne, Plan IGN) quand une carte de surface s'affiche : choix d'un point sur la carte, plan de situation du rapport, calibration du cap. Également, à l'ouverture de la <strong>vue éclatée</strong>, les bâtiments, routes, cours d'eau, végétation et relief d'un rectangle entourant votre réseau.</li>
+  <li><strong>IGN, Géoplateforme</strong> (<code>data.geopf.fr</code>) — fonds de carte (photographie aérienne, Plan IGN) quand une carte de surface s'affiche : choix d'un point sur la carte, plan de situation du rapport, calibration du cap. Également, à l'ouverture de la <strong>vue éclatée</strong>, les bâtiments, routes, cours d'eau, végétation et relief d'un rectangle entourant votre réseau. Enfin, seulement lorsque vous lancez le calcul de l'<strong>épaisseur de terrain</strong> (dans le rapport de session), le relief d'un rectangle entourant votre réseau, arrondi à 500 m (jamais le tracé lui-même), gardé ensuite sur le téléphone.</li>
   <li><strong>OpenStreetMap</strong> (<code>tile.openstreetmap.org</code>) — fond de carte OpenStreetMap, si vous le choisissez.</li>
   <li><strong>Recherche de lieu OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) — seulement si vous tapez une recherche dans le choix d'un point sur la carte : le texte tapé est envoyé.</li>
   <li><strong>Esri</strong> (<code>server.arcgisonline.com</code>) — photographie aérienne de la page « vue aérienne » des exports PDF et PNG.</li>
@@ -331,6 +331,19 @@
   demande le relief d'un rectangle entourant votre réseau, arrondi à 500 m (jamais
   le tracé lui-même), puis le garde sur l'ordinateur. Votre travail en cours est conservé localement afin
   de pouvoir être repris après un arrêt inattendu du logiciel.
+</p>
+<h2>Mises à jour</h2>
+<p>
+  Au lancement, l'Application demande au Play Store (Google Play) s'il existe une version plus récente. Si c'est le cas,
+  elle vous la propose ; la mise à jour est téléchargée et installée par le Play Store, seulement quand vous l'acceptez.
+  Aucune donnée de vos sessions n'est transmise à cette occasion.
+</p>
+<p>
+  Au démarrage, et une fois par jour au plus, Subterra Desktop lit un petit fichier public hébergé par GitHub Pages
+  (lavoixdupasse.github.io) qui indique le numéro de la dernière version. Le logiciel n'envoie aucune information sur
+  vous, votre ordinateur ou vos sessions ; comme pour toute page web, l'hébergeur voit l'adresse IP qui fait la demande.
+  Rien n'est téléchargé ni installé automatiquement : le bouton « Télécharger » ouvre la page de téléchargement dans
+  votre navigateur.
 </p>
 <h2>Rapports de plantage</h2>
 <p>
